@@ -29,10 +29,9 @@ export async function loginUser(credentials) {
 export async function analyzeResume(file, role, token) {
   const form = new FormData();
   form.append("file", file);
-  form.append("jobRole", role);
-  form.append("authToken", token);
+  form.append("role", role);
 
-  return safeFetch(`${API_BASE}/api/analyze`, {
+  return safeFetch(`${API_BASE}/analyze`, {
     method: "POST",
     body: form,
   });

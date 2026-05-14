@@ -5,3 +5,8 @@ pydantic>=2.8.0
 python-docx>=0.8.12
 pypdf>=4.0.0
 pydantic[email]
+pymupdf 
+pdfplumber 
+python-docx 
+rapidfuzz 
+nltk

@@ -75,7 +75,7 @@ function App() {
     }
     setLoading(true);
     try {
-      const response = await analyzeResume(resumeFile, selectedRole, user);
+      const response = await analyzeResume(resumeFile, selectedRole);
       setResult(response);
       setMessage("");
     } catch (error) {
